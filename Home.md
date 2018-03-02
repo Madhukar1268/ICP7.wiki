@@ -16,4 +16,8 @@ then we need to built android app in the with ionic built android and run androi
 
 when we connect our android phone with the system imageapp will be opened and dispalys like below
 
+![](https://github.com/Madhukar1268/ICP7/blob/master/DESTINATION/IMG-20180301-WA0004.jpg)
+
+then we can take any photo and upload in it so that it will also be uploaded in our project in firebase console.
+
 
