@@ -1,0 +1,13 @@
+Welcome to the ICP7 wiki!
+
+
+
+We need to download the source code which is giveen in the spread sheet.
+
+Then,we need to open google firebase,then goto console and create a new project.
+
+We need to enable emailid and passwords sign in methods in authentication.Then add web firebase ap.We will be displayed with a code ,we need to copy that code and change it in the source code.
+
+we need execute command ionic serve in the ionic promt we will be redirected to this page with email and login 
+
+
