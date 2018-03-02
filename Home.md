@@ -20,4 +20,10 @@ when we connect our android phone with the system imageapp will be opened and di
 
 then we can take any photo and upload in it so that it will also be uploaded in our project in firebase console.
 
+![](https://github.com/Madhukar1268/ICP7/blob/master/DESTINATION/IMG-20180301-WA0003.jpg)
+
+you will be getting an alert like this 
+
+
+
 
